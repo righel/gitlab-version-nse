@@ -258,6 +258,12 @@
             "10.0.7"
         ]
     },
+    "03b140f6172207fd1be069d24d1335286ec49920": {
+        "build": "gitlab-ce",
+        "versions": [
+            "19.3.10"
+        ]
+    },
     "03c32ebb6f19293950d4": {
         "build": "gitlab-ee",
         "versions": [
@@ -1554,6 +1560,7 @@
     "13634dcbd5fa6de1a6ae": {
         "build": "gitlab-ce",
         "versions": [
+            "19.3.10",
             "19.3.9"
         ]
     },
@@ -1650,6 +1657,12 @@
             "13.2.6",
             "13.2.5",
             "13.2.7"
+        ]
+    },
+    "149090e2b994990a96ecc46c93d40e38da2549ad": {
+        "build": "gitlab-ee",
+        "versions": [
+            "19.1.11"
         ]
     },
     "14925e89dd8fcbadc4624ab451d64238cc651365": {
@@ -2416,6 +2429,12 @@
         "build": "gitlab-ce",
         "versions": [
             "18.10.8"
+        ]
+    },
+    "1d622aeef067af01274e9569ac3760c8c15c7e1d": {
+        "build": "gitlab-ce",
+        "versions": [
+            "19.6.2"
         ]
     },
     "1d79a0b993a980425300cb498f83cbc2e3e6af68": {
@@ -4582,6 +4601,12 @@
             "12.0.8"
         ]
     },
+    "3659a8570d33cc5464b98b188bc75c9289830dc8": {
+        "build": "gitlab-ee",
+        "versions": [
+            "19.0.12"
+        ]
+    },
     "366aa2bea98b6d06866494f8907eddcc03d10acf": {
         "build": "gitlab-ce",
         "versions": [
@@ -5651,6 +5676,18 @@
         "build": "gitlab-ee",
         "versions": [
             "9.4.2"
+        ]
+    },
+    "4241a0b6b7729074108ed6a97d64b1c7a3c1e6d5": {
+        "build": "gitlab-ee",
+        "versions": [
+            "19.6.2"
+        ]
+    },
+    "42434e76e71a467160ab3eb08c16ef540fcb76ef": {
+        "build": "gitlab-ee",
+        "versions": [
+            "18.11.15"
         ]
     },
     "4244014a286fb646ff87": {
@@ -7028,9 +7065,10 @@
     "54a157896c1097396579": {
         "build": "gitlab-ce",
         "versions": [
-            "19.1.9",
+            "19.1.10",
+            "19.1.11",
             "19.1.8",
-            "19.1.10"
+            "19.1.9"
         ]
     },
     "54c8732b1026230698c8ae6ad39eb6d0609278c1": {
@@ -9396,9 +9434,10 @@
     "71b5f384f1ff0d721b3c": {
         "build": "gitlab-ce",
         "versions": [
-            "19.0.10",
             "19.0.11",
-            "19.0.9"
+            "19.0.9",
+            "19.0.12",
+            "19.0.10"
         ]
     },
     "71b89ad888202c76e5c9": {
@@ -13878,6 +13917,7 @@
     "aac8df77bf73deb820de": {
         "build": "gitlab-ee",
         "versions": [
+            "19.2.11",
             "19.2.10"
         ]
     },
@@ -14486,6 +14526,12 @@
             "19.0.5"
         ]
     },
+    "b21e20c1b33f9ee3136698a28b729ea09e0f79e4": {
+        "build": "gitlab-ce",
+        "versions": [
+            "19.1.11"
+        ]
+    },
     "b22cf2a96e496cb47830": {
         "build": "gitlab-ce",
         "versions": [
@@ -14502,9 +14548,10 @@
     "b2760d8991b170f6ad7a": {
         "build": "gitlab-ee",
         "versions": [
-            "19.1.9",
+            "19.1.10",
+            "19.1.11",
             "19.1.8",
-            "19.1.10"
+            "19.1.9"
         ]
     },
     "b28c4eb12bd74962f8c3": {
@@ -15229,6 +15276,12 @@
         "build": "gitlab-ee",
         "versions": [
             "15.7.0"
+        ]
+    },
+    "bc22e2a8a27535e74d5ffc3072f7d65f5a2b9aee": {
+        "build": "gitlab-ce",
+        "versions": [
+            "19.0.12"
         ]
     },
     "bc4277618d88119d7f63": {
@@ -17847,6 +17900,7 @@
         "build": "gitlab-ee",
         "versions": [
             "18.11.14",
+            "18.11.15",
             "18.11.12",
             "18.11.13"
         ]
@@ -18063,9 +18117,10 @@
     "df3035d0c4a5f9d8adc0": {
         "build": "gitlab-ee",
         "versions": [
-            "19.0.10",
             "19.0.11",
-            "19.0.9"
+            "19.0.9",
+            "19.0.12",
+            "19.0.10"
         ]
     },
     "df35a584380b571e113908bcd4d13e28a002aa09": {
@@ -18678,6 +18733,7 @@
     "e6d6096e1211df377ddc": {
         "build": "gitlab-ee",
         "versions": [
+            "19.3.10",
             "19.3.9"
         ]
     },
@@ -18911,6 +18967,12 @@
         "build": "gitlab-ee",
         "versions": [
             "17.1.8"
+        ]
+    },
+    "e960bd350349a20cc1df0953bc66c07c5cafcb10": {
+        "build": "gitlab-ee",
+        "versions": [
+            "19.3.10"
         ]
     },
     "e98edb555f7ea1690d21": {
@@ -20064,6 +20126,12 @@
             "11.4.6"
         ]
     },
+    "f778368e9d40cb69adcb1c69ce34cabc57634d84": {
+        "build": "gitlab-ee",
+        "versions": [
+            "19.2.11"
+        ]
+    },
     "f788a1e08d17b2a69243a65a260ab5f547d6ffea": {
         "build": "gitlab-ce",
         "versions": [
@@ -20073,7 +20141,14 @@
     "f79a8e724e1c27df89bc": {
         "build": "gitlab-ce",
         "versions": [
+            "19.2.11",
             "19.2.10"
+        ]
+    },
+    "f7b597d217b54445da13e7a27818e403231e97cf": {
+        "build": "gitlab-ce",
+        "versions": [
+            "19.2.11"
         ]
     },
     "f7c4d7bbe1d41c8bd199267b60991dc4e0564429": {
